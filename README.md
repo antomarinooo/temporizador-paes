@@ -6,8 +6,7 @@ programado y una guía para llenar la hoja de respuestas.
 
 > Funciona 100 % en el navegador, sin instalar nada y sin enviar datos a ningún servidor.
 
-**Demo:** `https://TU-USUARIO.github.io/temporizador-paes/` *(ver [Publicar en GitHub Pages](#publicar-en-github-pages))*
-
+**Demo:** https://temporizador-paes.vercel.app/
 ---
 
 ## Contenido
@@ -121,4 +120,4 @@ Alternativa sin Actions: *Deploy from a branch* → `main` → `/ (root)`.
 
 ## Licencia
 
-[MIT](LICENSE) © 2026 [TU NOMBRE]
+[MIT](LICENSE) © 2026 [ANTO MARINO]
