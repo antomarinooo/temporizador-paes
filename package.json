@@ -1,0 +1,11 @@
+{
+  "name": "temporizador-paes",
+  "version": "1.0.0",
+  "description": "Temporizador para simular ensayos PAES con avisos, descanso previo, inicio programado y guía de la hoja de respuestas.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "start": "npx --yes serve . -l 5173"
+  },
+  "keywords": ["paes", "temporizador", "ensayo", "educación", "chile"]
+}
